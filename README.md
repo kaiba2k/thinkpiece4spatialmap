@@ -1,0 +1,1 @@
+# thinkpiece4spatialmap
